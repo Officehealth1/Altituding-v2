@@ -1,0 +1,9 @@
+@supports (height: 100dvh) {
+    }
+
+[data-framer-appear-id] { opacity: 1 !important; }
+.framer-w5tn4, .framer-qvd7yx-container, .framer-1wx0bkg-container, .framer-e6kwu9-container, .framer-171oejd-container, .framer-djo1oa, .framer-1cbg7sx, .framer-1iqk6p9 { display: none !important; }
+
+:root body { background: rgb(255, 255, 255); }
+
+html body { background: var(--token-15d296e7-c5d1-416d-add7-be3f4225afa3, rgb(255, 255, 255)); }

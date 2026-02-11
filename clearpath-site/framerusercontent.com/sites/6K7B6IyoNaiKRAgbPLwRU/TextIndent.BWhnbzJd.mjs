@@ -1,0 +1,2 @@
+import{t as e}from"./rolldown-runtime.D1deASqF.mjs";import{c as t,o as n}from"./react.DJ3-bv_y.mjs";function r(e){return n=>t(e,{...n,style:{...n.style,columnCount:4,columnGap:`16px`,textIndent:`calc(20% + 16px)`}})}var i=e((()=>{n()}));export{r as n,i as t};
+//# sourceMappingURL=TextIndent.BWhnbzJd.mjs.map
